@@ -1,0 +1,10 @@
+{
+  "name": "optimum-arena",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Playable web prototype for the Optimum Arena PvP mini-game platform.",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "check": "node --check src/main.js"
+  }
+}
